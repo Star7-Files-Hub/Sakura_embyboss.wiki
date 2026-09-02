@@ -251,7 +251,7 @@ A: 这是 Tracearr 的安全设计。Tracearr 在终止会话前会检查 `Suppo
 
 ## License
 
-SakuraEmbyboss is licensed under GPL-3.0 and available on [GitHub](https://github.com/berry8838/Sakura_embyboss)
+SakuraEmbyboss is licensed under GPL-3.0 and available on [GitHub](https://github.com/Star7-Files-Hub/Sakura_embyboss)
 
 ---
 
